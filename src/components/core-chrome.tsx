@@ -36,7 +36,6 @@ type NavItem = { to: string; label: string; key: Exclude<CorePageKey, null>; hre
 export const CORE_NAV_ITEMS: NavItem[] = [
   { to: "/work", label: "Work", key: "work" },
   { to: "/blog", label: "Writing", key: "blog" },
-  { to: "/music", label: "Music", key: "music" },
   { to: "/spiix", href: SIGNALS_URL, label: "SPIIX", key: "spiix" },
   { to: "/contact", label: "Contact", key: "contact" },
 ];

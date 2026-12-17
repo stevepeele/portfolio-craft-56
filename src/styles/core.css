@@ -136,10 +136,10 @@
   height: 1px;
   background: var(--core-accent);
 }
-/* Nav CTA + mobile menu. The desktop row carries six destinations
-   plus the Work Together CTA; below 1020px the row gives way to a
-   real menu button and a full-width panel, so small screens get a
-   menu instead of a wrapped row of links. */
+/* Nav CTA + mobile menu. The desktop row carries the primary
+   destinations plus the Work Together CTA; below 1020px the row
+   gives way to a real menu button and a full-width panel, so small
+   screens get a menu instead of a wrapped row of links. */
 .core-root .core-navcta {
   font-size: 14px;
   font-weight: 600;

@@ -13,6 +13,13 @@ export type Crumb = { label: string; to?: string };
 
 const SITE_NAV = CORE_NAV_ITEMS;
 
+/** Same pages as the header, with Music kept here after it left the header. */
+const FOOTER_PAGES: Array<{ to: string; label: string; href?: string }> = [
+  ...SITE_NAV.slice(0, 2),
+  { to: "/music", label: "Music" },
+  ...SITE_NAV.slice(2),
+];
+
 function navActive(to: string, pathname: string) {
   if (to === "/work") {
     return pathname === "/work" || pathname.startsWith("/experience") || pathname.startsWith("/portfolio");
@@ -227,7 +234,7 @@ export function CtShell({
             <div>
               <h5>Pages</h5>
               <nav aria-label="Footer pages">
-                {SITE_NAV.map((l) =>
+                {FOOTER_PAGES.map((l) =>
                   l.href ? (
                     <a key={l.to} href={l.href}>
                       {l.label}
