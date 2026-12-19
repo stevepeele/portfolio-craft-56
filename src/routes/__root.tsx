@@ -228,6 +228,17 @@ function RootShell({ children }: { children: ReactNode }) {
           defer
           src="//js.hs-scripts.com/22009185.js"
         />
+        {/* Google tag (gtag.js) GA4 stevepeeleii.com */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-Z4B1402EEQ"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-Z4B1402EEQ');",
+          }}
+        />
       </head>
       <body>
         {children}

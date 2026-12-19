@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-NZYk81nU.js";import{t}from"./spiix-page-Bp0H1M7d.js";var n=e(),r=()=>(0,n.jsx)(t,{slug:`elite-mentorship`});export{r as component};
