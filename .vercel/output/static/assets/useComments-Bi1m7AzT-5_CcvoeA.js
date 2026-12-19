@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-hePW80VL.js";import{t}from"./react-CwJFpaho.js";import{hf as n}from"./PerspectiveProvider-DdyhoQYz-CUioMAEo.js";var r=e(t(),1);function i(){let e=(0,r.useContext)(n);if(!e)throw Error(`useComments must be used within a CommentsProvider`);return e}export{i as t};

@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-NZYk81nU.js";import{t}from"./spiix-page-Bp0H1M7d.js";var n=e(),r=()=>(0,n.jsx)(t,{slug:`gtm-audit`});export{r as component};

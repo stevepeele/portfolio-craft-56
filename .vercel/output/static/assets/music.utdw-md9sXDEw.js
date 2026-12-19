@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-NZYk81nU.js";import{p as t}from"./index-rWul0JEc.js";import{t as n}from"./music-project-page-Bha1KZeA.js";var r=e(),i=()=>(0,r.jsx)(n,{project:t});export{i as component};

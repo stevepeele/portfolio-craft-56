@@ -1,1 +1,0 @@
-function e(e,t=8){return e<=0?1:Math.ceil(e/t)}function t(e){let t=typeof e==`number`?e:typeof e==`string`?Number(e):NaN;return!Number.isFinite(t)||t<1?1:Math.floor(t)}function n(e,t){let n=Math.max(1,t);return!Number.isFinite(e)||e<1?1:Math.min(Math.floor(e),n)}function r(t,r,i=8){let a=(n(r,e(t.length,i))-1)*i;return t.slice(a,a+i)}export{r as i,n,t as r,e as t};

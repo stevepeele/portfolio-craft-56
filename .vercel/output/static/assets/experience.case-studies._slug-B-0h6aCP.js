@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-NZYk81nU.js";/* empty css             */import{c as t}from"./index-rWul0JEc.js";import{r as n}from"./case-study-RhY52doC.js";var r=e();function i(){let{study:e,prev:i,next:a}=t.useLoaderData();return(0,r.jsx)(n,{study:e,prev:i,next:a})}export{i as component};
