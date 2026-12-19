@@ -1,0 +1,32 @@
+
+.const-root{--bg:#05070d;--panel:#0a0f1c;--line:#1c2a44;--ink:#e8eefc;--mut:#93a4c4;--acc:#7dd3fc;--acc2:#a78bfa;--ok:#34d399;--warn:#fbbf24;background:radial-gradient(1000px 600px at 80% -10%,#16264d 0,transparent 60%),radial-gradient(800px 500px at 0 20%,#1b1035 0,transparent 55%),var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;min-height:100vh}
+.const-root *{box-sizing:border-box}.const-wrap{max-width:1240px;margin:0 auto;padding:28px 22px 90px}
+.const-nav{display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.const-nav b{color:var(--ink);font-weight:600}.const-nav a{color:var(--mut);text-decoration:none;margin-left:18px}
+.const-hero{padding:72px 0 34px;max-width:900px}.const-kicker{color:var(--acc);letter-spacing:.28em;font-size:12px;text-transform:uppercase}
+.const-hero h1{font-size:clamp(44px,7vw,88px);line-height:.98;font-weight:200;letter-spacing:-.03em;margin:18px 0}
+.const-hero h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.const-hero p{color:var(--mut);font-size:19px;line-height:1.65;max-width:760px}
+.const-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0}
+.const-stat{border:1px solid var(--line);background:rgba(10,15,28,.72);border-radius:16px;padding:18px}.const-stat b{font-size:30px;font-weight:300;display:block}.const-stat span{color:var(--mut);font-size:13px}
+.const-filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.const-filters button{background:transparent;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;font-size:13px}
+.const-filters button.on{color:#04101f;background:var(--acc);border-color:var(--acc);font-weight:600}
+.const-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:16px;align-items:start}
+.const-map{position:relative;border:1px solid var(--line);border-radius:22px;background:radial-gradient(circle at 50% 45%,rgba(125,211,252,.10),transparent 55%),#070b16;min-height:640px;overflow:hidden}
+.const-map:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.55) 1px,transparent 1px);background-size:72px 72px;opacity:.16}
+.const-map svg{position:absolute;inset:0;width:100%;height:100%}
+.const-node{position:absolute;transform:translate(-50%,-50%);background:none;border:0;color:var(--ink);cursor:pointer;font:inherit;text-align:center;z-index:2}
+.const-dot{display:block;margin:0 auto 6px;border-radius:50%;background:var(--acc);box-shadow:0 0 18px var(--acc);width:12px;height:12px}
+.const-node.big .const-dot{width:20px;height:20px;background:var(--acc2);box-shadow:0 0 26px var(--acc2)}
+.const-node small{display:block;font-size:11px;letter-spacing:.06em;color:var(--mut);max-width:110px}
+.const-node.sel small{color:var(--ink);font-weight:600}.const-node.dim{opacity:.18}
+.const-panel{border:1px solid var(--line);background:var(--panel);border-radius:22px;padding:24px;position:sticky;top:20px}
+.const-panel h2{font-weight:300;font-size:32px;margin:8px 0}.const-tag{color:var(--acc);text-transform:uppercase;letter-spacing:.2em;font-size:11px}
+.const-panel p{color:var(--mut);line-height:1.65}.const-panel li{color:var(--mut);line-height:1.6;margin:7px 0}
+.const-sec{margin-top:72px}.const-sec h2{font-size:clamp(30px,4vw,48px);font-weight:200;letter-spacing:-.02em}
+.const-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.const-card{border:1px solid var(--line);background:rgba(10,15,28,.72);border-radius:18px;padding:22px}
+.const-card h3{font-weight:500;margin-top:0}.const-card p,.const-card li{color:var(--mut);line-height:1.6}
+.const-code{background:#03050a;border:1px solid var(--line);border-radius:18px;padding:22px;overflow:auto;color:#b7f0d8;font-family:"JetBrains Mono",monospace;font-size:13px;line-height:1.7;white-space:pre}
+.const-flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.const-flow span{border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--mut)}.const-flow i{color:var(--acc);font-style:normal}
+@media(max-width:860px){.const-grid,.const-cards{grid-template-columns:1fr}.const-stats{grid-template-columns:repeat(2,1fr)}.const-map{min-height:560px}.const-panel{position:static}}
