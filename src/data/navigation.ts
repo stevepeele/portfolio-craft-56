@@ -2,10 +2,10 @@
    CORE_NAV_ITEMS in src/components/core-chrome.tsx so the two shells
    never disagree about what the site's sections are called. Home is
    the wordmark in both shells, not a nav item. */
-/* Building (/hacking) is not in the global nav on Steve's order
-   (2026-11-21); the section stays live at its URLs, unlinked, the same
-   treatment Music had before it returned to the nav. Experience stays
-   reachable from Work and the footer. */
+/* Building (/hacking) and Music stay live at their URLs and are not
+   in the global nav. Experience stays reachable from Work and the
+   footer. Music stays reachable by direct URL, the footer, and
+   on-page paths. */
 /** SPIIX moved to its own site, Signals by SPII; the SPIIX entry links there. */
 export const SIGNALS_URL = "https://www.signalsbyspii.com/";
 
@@ -20,7 +20,6 @@ export type PrimaryNavItem = {
 export const primaryNav: PrimaryNavItem[] = [
   { to: "/work", label: "Work", exact: false, match: ["/work", "/portfolio", "/experience"] },
   { to: "/blog", label: "Writing", exact: false, match: ["/blog"] },
-  { to: "/music", label: "Music", exact: false, match: ["/music"] },
   { to: "/spiix", href: SIGNALS_URL, label: "SPIIX", exact: false, match: ["/spiix", "/advisory", "/services"] },
 ];
 
