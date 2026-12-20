@@ -124,6 +124,7 @@ export function initSpiix(cfg: SpiixConfig): boolean {
     autocapture: !!cfg.autocapture,
     person_profiles: cfg.person_profiles || "identified_only",
     persistence: "localStorage+cookie",
+    capture_exceptions: true,
   });
   posthog.register({
     org: "spiix",
