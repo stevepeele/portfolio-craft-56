@@ -91,6 +91,17 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   const router = useRouter();
   useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
+    // Production React does not rethrow boundary-caught errors to window.onerror,
+    // so PostHog exception autocapture never sees them. Capture explicitly, and
+    // no-op on SSR or when initSpiix has not loaded PostHog (preview/localhost).
+    if (typeof window === "undefined") return;
+    try {
+      if (posthog.__loaded) {
+        posthog.captureException(error, { boundary: "tanstack_root_error_component" });
+      }
+    } catch {
+      /* ignore */
+    }
   }, [error]);
 
   return (

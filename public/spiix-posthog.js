@@ -183,7 +183,8 @@
     capture_pageleave: true,
     autocapture: !!cfg.autocapture,
     person_profiles: cfg.person_profiles || "identified_only",
-    persistence: "localStorage+cookie"
+    persistence: "localStorage+cookie",
+    capture_exceptions: true
   });
   window.posthog.register(superProps);
 
